@@ -1,0 +1,96 @@
+my varible . i am going to change my vaiable
+
+print("hellow\hey it is pelumi")
+
+a,b,c,d=2,2,2,2
+a,b,c,d
+age = 13
+print(age)
+price = 19.99
+print (f"you are {age} years old")
+age =15,17,17,18
+print(age)
+players =25
+quantity =100
+print(f" there are {players}  players in tyhe country")
+print(f"the {quantity}bags of rice are good ")
+gpa =2.24
+print (f"{gpa}of messi gpa  " )
+
+
+online =True
+offline =False
+running = True
+print(f"{online}")
+print(f"{offline}")
+print(f"{running}")
+
+
+a = 10
+b =  12
+c = 26
+print(a + b)
+print(a - b)
+print(a + b + c)
+print(a - c + b)
+
+
+a = 9
+a +=1
+print(a)
+
+
+
+
+
+
+
+
+import math
+x =  5
+print( f"the log of x is :" ,math.log(x))
+
+
+import math
+x  = 12
+y = math .log (x )
+print (f"the log of x is:"  ,y)
+
+
+
+if 5 > 2 :
+    print("five is greater")
+
+
+
+    print(3 < 4)
+    print(True and False)
+print(True or False)
+
+
+
+a = True
+type (a)
+
+
+is_ranning =False 
+print (not is_ranning )
+
+
+
+has_money = True
+has_card =True
+print(has_card  and has_money)
+
+is_kenny =19
+print ( True  and False)
+
+
+age = int(input("Enter your age:"))
+
+if age >=50: 
+    print ("you are alligabe to sing")         
+elif age >=20 : 
+    print("you can try") 
+else: age >= 0
+print("you are underage / try next time ")
